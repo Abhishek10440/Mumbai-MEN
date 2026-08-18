@@ -26,7 +26,7 @@ const Header = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           
-          {/* Logo */}
+          {/* ✅ LOGO - IMAGE + TEXT */}
           <Link to="/" className="flex items-center gap-3 flex-shrink-0">
             <img 
               src="/image/logo.jpeg" 
@@ -97,7 +97,7 @@ const Header = () => {
               )}
             </div>
 
-            {/* ✅ Phone Number - Directly Visible */}
+            {/* Phone Number */}
             <a
               href="tel:+917366005363"
               className="flex items-center gap-2 text-gray-700 hover:text-primary-600 transition font-medium"
@@ -151,7 +151,7 @@ const Header = () => {
               ))}
             </div>
 
-            {/* ✅ Mobile Phone Number */}
+            {/* Mobile Phone Number */}
             <a
               href="tel:+917366005363"
               className="flex items-center gap-3 py-3 text-gray-700 font-medium"

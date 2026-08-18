@@ -7,17 +7,21 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           
-          {/* Brand */}
+          {/* Brand with Logo */}
           <div>
-            <div className="flex items-center mb-4">
+            <div className="flex items-center gap-3 mb-4">
               <img 
-                src="/image/mumbai-man-logo.svg" 
+                src="/image/logo.jpeg" 
                 alt="Mumbai Man Packers & Movers" 
                 className="h-10 w-auto object-contain"
                 onError={(e) => {
                   e.target.style.display = 'none'
                 }}
               />
+              <div>
+                <h3 className="text-xl font-bold text-white">Mumbai Man</h3>
+                <p className="text-xs text-gray-400 tracking-wider uppercase">Packers & Movers</p>
+              </div>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
               Trusted Packers and Movers in Kandivali, Mumbai. Safe, affordable and professional shifting services.
@@ -63,7 +67,9 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-2">
                 <Phone size={16} />
-                <a href="tel:+917366005363" className="hover:text-white">+91 73660 05363</a>
+                <a href="tel:+917366005363" className="hover:text-white font-medium">
+                  +91 73660 05363
+                </a>
               </li>
               <li className="flex items-center gap-2">
                 <Mail size={16} />
